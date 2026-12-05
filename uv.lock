@@ -1375,14 +1375,14 @@ wheels = [
 
 [[package]]
 name = "pyrig-openssf"
-version = "1.8.0"
+version = "1.8.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyrig" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/31/d0fd4fb3e3f851f568b49987e62b4e678b87fb473753ae6aab3118d4a510/pyrig_openssf-1.8.0.tar.gz", hash = "sha256:f81d9bdfca728b8055361e6dedbba2f604f89e191d2091a6d0be19cd5ed6bde2", size = 19194, upload-time = "2026-12-05T19:06:18.707Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/c5/ed9c090ab17d61b4cdba1225ec0a7a1ec32aafb05e21e35d3ea86a60e4ab/pyrig_openssf-1.8.1.tar.gz", hash = "sha256:c33bd6779ff657f654db40532508b4084c2c0aba01aaefc95f71aa2d7f2672b9", size = 19187, upload-time = "2026-12-05T19:11:23.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9f/44/d65c91506e634cead3d652a35a00a9c41cac06b50692712d3fb2afce63c0/pyrig_openssf-1.8.0-py3-none-any.whl", hash = "sha256:8e5684ef14fb8ac78d26a44b226111bc982533c973fe6698c6966de772e63fe8", size = 24071, upload-time = "2026-12-05T19:06:17.47Z" },
+    { url = "https://files.pythonhosted.org/packages/9c/a9/5a40db741c6fd84d8d6c9ad97a6152680b90957e311fbd1cdd6fcc2287b2/pyrig_openssf-1.8.1-py3-none-any.whl", hash = "sha256:b9e75f3ffca38c4bfbbf86be33000ea735088721724f5ff7547b351811436d74", size = 24071, upload-time = "2026-12-05T19:11:22.188Z" },
 ]
 
 [[package]]
