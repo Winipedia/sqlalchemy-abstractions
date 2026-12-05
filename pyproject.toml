@@ -25,7 +25,9 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
+  "inflection>=0.6.1",
   "pyrig-runtime>=3.28.12",
+  "sqlalchemy>=2.1.10",
 ]
 
 [project.urls]
