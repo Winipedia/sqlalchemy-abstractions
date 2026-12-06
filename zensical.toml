@@ -1,6 +1,6 @@
 [project]
 site_name = "sqlalchemy-abstractions"
-site_description = "Add your description here"
+site_description = "Reusable utilities for SQLAlchemy."
 site_url = "https://Winipedia.github.io/sqlalchemy-abstractions"
 repo_url = "https://github.com/Winipedia/sqlalchemy-abstractions"
 edit_uri = "edit/main/docs"

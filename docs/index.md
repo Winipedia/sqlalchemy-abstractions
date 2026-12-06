@@ -50,6 +50,6 @@
 
 ---
 
-> Add your description here
+> Reusable utilities for SQLAlchemy.
 
 ---

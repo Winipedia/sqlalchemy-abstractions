@@ -22,7 +22,7 @@
   "name": "sqlalchemy-abstractions"
   "repositories":
     -
-      "comment": "Add your description here"
+      "comment": "Reusable utilities for SQLAlchemy."
       "name": "sqlalchemy-abstractions"
       "url": "https://github.com/Winipedia/sqlalchemy-abstractions"
   "vulnerability-reporting":
